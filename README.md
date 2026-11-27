@@ -1,56 +1,19 @@
-# Hey, I'm Daksh Goswami 👋
+# ᴅᴀᴋꜱʜ ɢᴏꜱᴡᴀᴍɪ
 
-### First-Year Computer Science Engineering Student | Aspiring Software Developer
+<p align="center">
+  <samp>Computer Science Student · Developer · Builder</samp>
+</p>
 
-I'm a Computer Science student passionate about building software, exploring new technologies, and turning ideas into working solutions.
+<p align="center">
+  <i>Turning ideas into working software.</i>
+</p>
 
-I enjoy programming, experimenting with projects, and continuously improving my development skills. Currently focused on strengthening my programming fundamentals and building practical projects.
+<p align="center">
+  <code>C</code> · <code>C++</code> · <code>Python</code> · <code>JavaScript</code> · <code>HTML</code> · <code>CSS</code> · <code>SQL</code>
+</p>
 
----
-
-### 💻 Tech Stack
-
-**Programming Languages**
-- C
-- C++
-- Python
-- JavaScript
-
-**Web Development**
-- HTML
-- CSS
-
-**Database**
-- SQL
-
-**Tools & Platforms**
-- Git
-- GitHub
-- VS Code
-
----
-
-### 🚀 What I'm Up To
-
-- Strengthening my problem-solving and programming fundamentals.
-- Learning and exploring modern web development.
-- Building projects to apply what I learn.
-- Improving my development workflow with Git and GitHub.
-- Exploring opportunities to collaborate and learn from other developers.
-
----
-
-### 📌 Featured Projects
-
-Check out my repositories to explore the projects I'm working on and the things I'm learning along the way.
-
----
-
-### 🌐 Connect With Me
-
-- **LinkedIn:** [Your LinkedIn URL](https://www.linkedin.com/)
-- **GitHub:** [@daksh-Codez](https://github.com/daksh-Codez)
-
----
+<p align="center">
+  <a href="https://github.com/daksh-Codez">GitHub</a> · <a href="YOUR_LINKEDIN_URL">LinkedIn</a>
+</p>
 
 *Learning, building, and improving one project at a time.* 🚀
