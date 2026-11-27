@@ -1,4 +1,4 @@
-## Hey there! 👋
+## Hey Buddie! 👋
 
 I'm **Daksh Goswami**, A CS Major Student from New Delhi, India.
 
