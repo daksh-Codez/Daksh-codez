@@ -1,10 +1,10 @@
 ## Hey there! 👋
 
-I'm **Daksh**, a Computer Science student and developer from India.
+I'm **Daksh Goswami**, A CS Major Student from New Delhi, India.
 
 I enjoy building things, experimenting with code, and turning random ideas into actual projects.
 
-My current tech stack revolves around **C, C++, Python, JavaScript, HTML, CSS, and SQL**.
+My current tech stack revolves around **C, C++, Python, HTML, CSS, and SQL**.
 
 I'm constantly exploring new technologies, improving my development skills, and building projects along the way.
 
@@ -20,4 +20,4 @@ I'm constantly exploring new technologies, improving my development skills, and 
 ### Find me around the web
 
 [GitHub](https://github.com/daksh-Codez) 
-[LinkedIn](www.linkedin.com/in/daksh-goswami-3008d)
+· [LinkedIn](https://www.linkedin.com/in/daksh-goswami-3008d/)
