@@ -1,19 +1,26 @@
-# ᴅᴀᴋꜱʜ ɢᴏꜱᴡᴀᴍɪ
+## Hey there! 👋
 
-<p align="center">
-  <samp>Computer Science Student · Developer · Builder</samp>
-</p>
+I'm **Daksh**, a Computer Science student and developer from India.
 
-<p align="center">
-  <i>Turning ideas into working software.</i>
-</p>
+I enjoy building things, experimenting with code, and turning random ideas into actual projects.
 
-<p align="center">
-  <code>C</code> · <code>C++</code> · <code>Python</code> · <code>JavaScript</code> · <code>HTML</code> · <code>CSS</code> · <code>SQL</code>
-</p>
+My current tech stack revolves around **C, C++, Python, JavaScript, HTML, CSS, and SQL**.
 
-<p align="center">
-  <a href="https://github.com/daksh-Codez">GitHub</a> · <a href="YOUR_LINKEDIN_URL">LinkedIn</a>
-</p>
+I'm constantly exploring new technologies, improving my development skills, and building projects along the way.
 
-*Learning, building, and improving one project at a time.* 🚀
+**Currently:** Learning, building, and figuring out what's possible.
+
+### A little more about me
+
+- 💻 More into building than just reading theory.
+- 🚀 Interested in software development and product building.
+- 🛠️ Love experimenting with new ideas.
+- 🌱 Always learning something new.
+
+### Find me around the web
+
+[GitHub](https://github.com/daksh-Codez) · [LinkedIn](www.linkedin.com/in/daksh-goswami-3008d)
+
+---
+
+<sub>Building things, breaking things, learning things. Repeat.</sub>
