@@ -21,7 +21,3 @@ I'm constantly exploring new technologies, improving my development skills, and 
 
 [GitHub](https://github.com/daksh-Codez) 
 · [LinkedIn](https://www.linkedin.com/in/daksh-goswami-3008d/)
-
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
