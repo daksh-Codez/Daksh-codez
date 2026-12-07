@@ -12,7 +12,6 @@ I'm constantly exploring new technologies, improving my development skills, and 
 
 ### A little more about me
 
-- More into building than just reading theory.
 - Interested in software development and product building.
 - Love experimenting with new ideas.
 - Always learning something new.
